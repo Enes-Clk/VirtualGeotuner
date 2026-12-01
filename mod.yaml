@@ -1,0 +1,3 @@
+﻿title: Virtual Geotuner
+description: Adds unlockable virtual geotuning levels to geysers from the details panel. Virtual levels use the vanilla GeoTuner values and share the 5 level limit with physical geotuners.
+staticID: VirtualGeotuner
